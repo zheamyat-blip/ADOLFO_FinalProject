@@ -1,112 +1,59 @@
 # ADOLFO_FinalProject
-Derivative by First Principles Simulator – AI-Assistance Disclosure
+# Derivative by First Principles Simulator
 
-ChatGPT was used as an AI assistance tool during the development of this project.
+## Assigned project
+**Student:** Zhea Elaine Adolfo  
+**Project title:** Derivative by First Principles Simulator
 
-* Assistance in drafting and improving the default and parameterized constructors, getters, setters, and calculation methods in DerivativeSimulator.java.
-  
-* Assistance in implementing input validation, including checking for non-numeric, invalid, and unsupported input values.
+## Project description
+This beginner-friendly Java console program uses a quadratic polynomial:
 
-* Assistance in implementing the derivative calculation using the First Principles Definition of the Derivative.
+f(x) = ax^2 + bx + c
 
-* Assistance in organizing mathematical calculations using variables and methods to evaluate the function at a given value of x.
+It compares:
+1. The difference quotient from first principles: [f(x + h) - f(x)] / h
+2. The exact derivative using the power rule: f'(x) = 2ax + b
 
-* Assistance in implementing the calculation of f(x), f(x+h), and the difference quotient.
+The program tests several step sizes (h) and displays the estimate and absolute error in a formatted table.
 
-* Assistance in organizing user input, displaying derivative results, and formatting the console output in ADOLFO_FinalProject.java.
-  
-* Assistance in improving constructor validation by checking all input values before assigning them to the private attributes.
-  
-* The final code was reviewed, tested, and understood to ensure that the implementation follows the correct mathematical formulas and Object-Oriented Programming (OOP) principles.
-  
-Formulas Used
+## Files
+- `DerivativeSimulator.java` — domain/model class. It stores the coefficients privately, validates values, and performs the calculations.
+- `DerivativeSimulatorApp.java` — driver class. It accepts user input, runs the step-size sweep, and displays the results.
 
-1. First Principles Definition of the Derivative
+## How to compile and run
+Place both Java files in the same folder. Open a terminal in that folder and run:
 
-f'(x) = lim(h→0) [f(x+h) - f(x)] / h
+```bash
+javac DerivativeSimulator.java DerivativeSimulatorApp.java
+java DerivativeSimulatorApp
+```
 
-2. Difference Quotient
+## OOP requirements shown
+- **Multi-class separation:** model class and driver class are in separate Java files.
+- **Encapsulation:** polynomial coefficients and step size are private.
+- **Constructors:** both default and parameterized constructors are included.
+- **Validated mutators and accessors:** setters check values; getters provide safe access.
+- **Behavioral methods:** function evaluation, difference quotient, exact derivative, absolute error, current-step calculation, and polynomial description.
+- **Parametric sweep:** an array of h values is processed using a loop, and `printf` displays an aligned table.
 
-[f(x+h) - f(x)] / h
+## Formula verification
+For f(x) = ax^2 + bx + c:
 
-3. Function Evaluation
+f(x + h) = a(x + h)^2 + b(x + h) + c
 
-f(x)
+[f(x + h) - f(x)] / h
+= [a(x + h)^2 + b(x + h) + c - (ax^2 + bx + c)] / h
+= [2axh + ah^2 + bh] / h
+= 2ax + ah + b
 
-4. Function Evaluation at x+h
+As h approaches 0, 2ax + ah + b approaches 2ax + b.
 
-f(x+h)
+The exact derivative by the power rule is:
 
-5. Derivative Approximation
+f'(x) = 2ax + b
 
-f'(x) ≈ [f(x+h) - f(x)] / h
+Therefore, the first-principles estimate approaches the exact derivative as h approaches 0.
 
-Where:
-f(x) = Original function evaluated at x
-f(x+h) = Function evaluated at x+h
-x = Given value of the variable
-h = Small increment approaching zero
-f'(x) = Derivative of the function at x
-Formula Verification
+## AI assistance disclosure
+AI assistance was used to help organize the Java class structure, comments, input/output flow, and formula explanation. The formulas were checked by expanding f(x + h), simplifying the difference quotient, and comparing its limit as h approaches 0 with the power-rule derivative. The student should compile, run, test different coefficients and x-values, and be prepared to explain and modify the code during the oral defense.
 
-The formulas were checked using the First Principles Definition of the Derivative and manual calculations.
-
-For verification, the following sample function and values were used:
-
-Given:
-
-f(x) = x²
-x = 3
-h = 0.001
-
-Step 1: Calculate the Original Function
-
-f(x) = x²
-f(3) = 3²
-f(3) = 9
-
-Step 2: Calculate the Function at x+h
-
-f(x+h) = (x+h)²
-f(3+0.001) = (3.001)²
-f(3.001) = 9.006001
-
-Step 3: Calculate the Difference Quotient
-
-[f(x+h) - f(x)] / h
-
-= (9.006001 - 9) / 0.001
-
-= 0.006001 / 0.001
-
-= 6.001
-
-Step 4: Determine the Exact Derivative Using First Principles
-
-f'(x) = lim(h→0) [(x+h)² - x²] / h
-
-= lim(h→0) [x² + 2xh + h² - x²] / h
-
-= lim(h→0) [2xh + h²] / h
-
-= lim(h→0) (2x + h)
-
-= 2x
-
-
-Substituting x = 3:
-
-
-f'(3) = 2(3)
-
-f'(3) = 6
-
-Verification Result
-
-The calculated derivative using the difference quotient with h = 0.001 is 6.001, which is approximately equal to the exact derivative of 6 obtained using the First Principles Definition.
-
-The small difference is due to the value of h, which is an approximation approaching zero. As the value of h becomes smaller, the calculated derivative approaches the exact derivative.
-
-The result confirms that the Derivative by First Principles Simulator correctly applies the mathematical definition of a derivative.
-
-The program was also tested using different function inputs and values of x to verify the accuracy of the calculations and the proper implementation of the mathematical formulas and OOP principles.
