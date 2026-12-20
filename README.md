@@ -17,15 +17,15 @@ It compares:
 The program tests several step sizes (h) and displays the estimate and absolute error in a formatted table.
 
 ## Files
-- `DerivativeSimulator.java` — domain/model class. It stores the coefficients privately, validates values, and performs the calculations.
-- `DerivativeSimulatorApp.java` — driver class. It accepts user input, runs the step-size sweep, and displays the results.
+- `ADOLFO_FinalProject.java` — domain/model class. It stores the coefficients privately, validates values, and performs the calculations.
+- `DerivativeSimulator.java` — driver class. It accepts user input, runs the step-size sweep, and displays the results.
 
 ## How to compile and run
 Place both Java files in the same folder. Open a terminal in that folder and run:
 
 ```bash
-javac DerivativeSimulator.java DerivativeSimulatorApp.java
-java DerivativeSimulatorApp
+javac ADOLFO_FinalProject.java DerivativeSimulatorApp.java
+java DerivativeSimulator
 ```
 
 ## OOP requirements shown
