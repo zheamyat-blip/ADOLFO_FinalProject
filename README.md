@@ -3,14 +3,22 @@ Derivative by First Principles Simulator – AI-Assistance Disclosure
 
 ChatGPT was used as an AI assistance tool during the development of this project.
 
-Assistance in drafting and improving the default and parameterized constructors, getters, setters, and calculation methods in DerivativeSimulator.java.
-Assistance in implementing input validation, including checking for non-numeric, invalid, and unsupported input values.
-Assistance in implementing the derivative calculation using the First Principles Definition of the Derivative.
-Assistance in organizing mathematical calculations using variables and methods to evaluate the function at a given value of x.
-Assistance in implementing the calculation of f(x), f(x+h), and the difference quotient.
-Assistance in organizing user input, displaying derivative results, and formatting the console output in ADOLFO_FinalProject.java.
-Assistance in improving constructor validation by checking all input values before assigning them to the private attributes.
-The final code was reviewed, tested, and understood to ensure that the implementation follows the correct mathematical formulas and Object-Oriented Programming (OOP) principles.
+* Assistance in drafting and improving the default and parameterized constructors, getters, setters, and calculation methods in DerivativeSimulator.java.
+  
+* Assistance in implementing input validation, including checking for non-numeric, invalid, and unsupported input values.
+
+* Assistance in implementing the derivative calculation using the First Principles Definition of the Derivative.
+
+* Assistance in organizing mathematical calculations using variables and methods to evaluate the function at a given value of x.
+
+* Assistance in implementing the calculation of f(x), f(x+h), and the difference quotient.
+
+* Assistance in organizing user input, displaying derivative results, and formatting the console output in ADOLFO_FinalProject.java.
+  
+* Assistance in improving constructor validation by checking all input values before assigning them to the private attributes.
+  
+* The final code was reviewed, tested, and understood to ensure that the implementation follows the correct mathematical formulas and Object-Oriented Programming (OOP) principles.
+  
 Formulas Used
 
 1. First Principles Definition of the Derivative
