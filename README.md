@@ -15,31 +15,22 @@ Formulas Used
 
 1. First Principles Definition of the Derivative
 
-text
 f'(x) = lim(h→0) [f(x+h) - f(x)] / h
-
 
 2. Difference Quotient
 
-text
 [f(x+h) - f(x)] / h
-
 
 3. Function Evaluation
 
-text
 f(x)
-
 
 4. Function Evaluation at x+h
 
-text
 f(x+h)
-
 
 5. Derivative Approximation
 
-text
 f'(x) ≈ [f(x+h) - f(x)] / h
 
 Where:
@@ -56,25 +47,24 @@ For verification, the following sample function and values were used:
 
 Given:
 
-text
 f(x) = x²
 x = 3
 h = 0.001
 
 Step 1: Calculate the Original Function
-text
+
 f(x) = x²
 f(3) = 3²
 f(3) = 9
 
 Step 2: Calculate the Function at x+h
-text
+
 f(x+h) = (x+h)²
 f(3+0.001) = (3.001)²
 f(3.001) = 9.006001
 
 Step 3: Calculate the Difference Quotient
-text
+
 [f(x+h) - f(x)] / h
 
 = (9.006001 - 9) / 0.001
@@ -84,7 +74,7 @@ text
 = 6.001
 
 Step 4: Determine the Exact Derivative Using First Principles
-text
+
 f'(x) = lim(h→0) [(x+h)² - x²] / h
 
 = lim(h→0) [x² + 2xh + h² - x²] / h
@@ -98,7 +88,7 @@ f'(x) = lim(h→0) [(x+h)² - x²] / h
 
 Substituting x = 3:
 
-text
+
 f'(3) = 2(3)
 
 f'(3) = 6
