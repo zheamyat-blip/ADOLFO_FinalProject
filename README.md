@@ -11,7 +11,7 @@ ChatGPT was used as an AI assistance tool during the development of this project
 
  * Assistance in organizing the parametric sweep using arrays and loops to calculate the difference quotient and absolute error for different step sizes.
 
- * Assistance in organizing user input, displaying mathematical results, and formatting the console output in ADOLFO_FINALPROJECT.java.
+ * Assistance in organizing user input, displaying mathematical results, and formatting the console output in ADOLFO_FinalProject.java.
 
  * Assistance in improving constructor validation by checking all input values before assigning them to the private attributes.
 
