@@ -1,59 +1,68 @@
 # ADOLFO_FinalProject
 # Derivative by First Principles Simulator
 
-## Assigned project
-**Student:** Zhea Elaine Adolfo  
-**Project title:** Derivative by First Principles Simulator
+ChatGPT was used as an AI assistance tool during the development of this project.
 
-## Project description
-This beginner-friendly Java console program uses a quadratic polynomial:
+Assistance in drafting and improving the default and parameterized constructors, getters, setters, and calculation methods in DerivativeSimulator.java.
 
-f(x) = ax^2 + bx + c
+Assistance in implementing input validation, including checking for non-numeric, invalid, NaN, and infinite values.
 
-It compares:
-1. The difference quotient from first principles: [f(x + h) - f(x)] / h
-2. The exact derivative using the power rule: f'(x) = 2ax + b
+Assistance in implementing the First Principles Definition of the Derivative and the exact derivative calculation using the power rule.
 
-The program tests several step sizes (h) and displays the estimate and absolute error in a formatted table.
+Assistance in organizing the parametric sweep using arrays and loops to calculate the difference quotient and absolute error for different step sizes.
 
-## Files
-- `ADOLFO_FinalProject.java` — domain/model class. It stores the coefficients privately, validates values, and performs the calculations.
-- `DerivativeSimulator.java` — driver class. It accepts user input, runs the step-size sweep, and displays the results.
+Assistance in organizing user input, displaying mathematical results, and formatting the console output in ADOLFO_FINALPROJECT.java.
 
-## How to compile and run
-Place both Java files in the same folder. Open a terminal in that folder and run:
+Assistance in improving constructor validation by checking all input values before assigning them to the private attributes.
 
-```bash
-javac ADOLFO_FinalProject.java DerivativeSimulatorApp.java
-java DerivativeSimulator
-```
+The final code was reviewed, tested, and understood to ensure that the implementation follows the required mathematical formulas and Object-Oriented Programming (OOP) principles.
 
-## OOP requirements shown
-- **Multi-class separation:** model class and driver class are in separate Java files.
-- **Encapsulation:** polynomial coefficients and step size are private.
-- **Constructors:** both default and parameterized constructors are included.
-- **Validated mutators and accessors:** setters check values; getters provide safe access.
-- **Behavioral methods:** function evaluation, difference quotient, exact derivative, absolute error, current-step calculation, and polynomial description.
-- **Parametric sweep:** an array of h values is processed using a loop, and `printf` displays an aligned table.
+Formulas Used
+Quadratic Function
 
-## Formula verification
-For f(x) = ax^2 + bx + c:
+f(x) = ax² + bx + c
 
-f(x + h) = a(x + h)^2 + b(x + h) + c
+Function Evaluation at x+h
 
-[f(x + h) - f(x)] / h
-= [a(x + h)^2 + b(x + h) + c - (ax^2 + bx + c)] / h
-= [2axh + ah^2 + bh] / h
-= 2ax + ah + b
+f(x+h) = a(x+h)² + b(x+h) + c
 
-As h approaches 0, 2ax + ah + b approaches 2ax + b.
+Difference Quotient
 
-The exact derivative by the power rule is:
+[f(x+h) - f(x)] / h
+
+First Principles Definition of the Derivative
+
+f'(x) = lim(h→0) [f(x+h) - f(x)] / h
+
+Exact Derivative Using the Power Rule
 
 f'(x) = 2ax + b
 
-Therefore, the first-principles estimate approaches the exact derivative as h approaches 0.
+Absolute Error
 
-## AI assistance disclosure
-AI assistance was used to help organize the Java class structure, comments, input/output flow, and formula explanation. The formulas were checked by expanding f(x + h), simplifying the difference quotient, and comparing its limit as h approaches 0 with the power-rule derivative. The student should compile, run, test different coefficients and x-values, and be prepared to explain and modify the code during the oral defense.
+Absolute Error = |Exact Derivative - Difference Quotient|
 
+Where:
+
+a = Coefficient of x²
+
+b = Coefficient of x
+
+c = Constant term
+
+x = Given value of the variable
+
+h = Small step size approaching zero
+
+f(x) = Original function evaluated at x
+
+f(x+h) = Function evaluated at x+h
+
+f'(x) = Derivative of the function at x
+
+# Verification Result
+The calculated derivative using the difference quotient with h = 0.001 is 6.001, which is approximately equal to the exact derivative of 6. The absolute error is 0.001.
+
+The result demonstrates that as the step size (h) approaches zero, the difference quotient approaches the exact derivative. Small differences may occur because of numerical approximation and floating-point rounding.
+
+The parametric sweep was also used to compare the difference quotient and absolute error at six different step sizes. The results demonstrate that the estimate generally becomes closer to the exact derivative as h decreases, although very small step sizes may introduce rounding effects.
