@@ -460,6 +460,7 @@ f
 f 
 ′
  (3)=6
+
 Verification Result
 The calculated derivative using the difference quotient with 
 h
